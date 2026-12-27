@@ -1,0 +1,26 @@
+name: translator_pro
+description: مترجم احترافي يعمل بدون إنترنت
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  google_mlkit_commons: any
+  google_mlkit_translation: any
+  google_mlkit_text_recognition: any
+  google_mlkit_language_id: any
+  camera: 0.10.6
+  image_picker: ^1.1.2
+  speech_to_text: ^6.6.0
+  flutter_tts: ^4.0.2
+  share_plus: ^9.0.0
+  shared_preferences: ^2.3.0
+
+flutter:
+  uses-material-design: true
